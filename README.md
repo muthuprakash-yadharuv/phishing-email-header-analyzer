@@ -1,4 +1,4 @@
-# Phishing Email Header Analyzer
+﻿# Phishing Email Header Analyzer
 
 A small Python tool that reads a raw `.eml` file and scores it for phishing indicators. Built as a SOC L1 triage aid: it automates the first checks an analyst does by hand when a user reports a suspicious email.
 
@@ -25,6 +25,8 @@ python email_header_analyzer.py samples/phishing.eml --json
 Exit code: `0` low risk, `1` medium, `2` high. This makes it easy to use in scripts.
 
 ## Example output
+
+![Demo](assets/demo.png)
 
 ```
 Subject        : Urgent: verify your account within 24 hours
@@ -61,3 +63,4 @@ python -m unittest discover -s tests -v
 ## License
 
 MIT
+
